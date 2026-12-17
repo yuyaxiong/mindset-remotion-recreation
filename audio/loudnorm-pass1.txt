@@ -1,0 +1,28 @@
+[aist#0:0/pcm_s16le @ 0x15a70b720] Guessed Channel Layout: mono
+Input #0, wav, from 'audio/narration-timed.wav':
+  Duration: 00:00:09.87, bitrate: 768 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, mono, s16, 768 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Audio: pcm_s16le, 192000 Hz, mono, s16, 3072 kb/s
+    Metadata:
+      encoder         : Lavc63.24.100 pcm_s16le
+[Parsed_loudnorm_0 @ 0x15b407080] 
+{
+	"input_i" : "-22.12",
+	"input_tp" : "-0.00",
+	"input_lra" : "4.70",
+	"input_thresh" : "-32.21",
+	"output_i" : "-20.86",
+	"output_tp" : "-2.00",
+	"output_lra" : "4.90",
+	"output_thresh" : "-31.05",
+	"normalization_type" : "dynamic",
+	"target_offset" : "4.76"
+}
+[out#0/null @ 0x15a70b8e0] video:0KiB audio:3700KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:09.90 bitrate=N/A speed=30.5x elapsed=0:00:00.32    

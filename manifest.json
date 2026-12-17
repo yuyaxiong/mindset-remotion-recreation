@@ -1,0 +1,72 @@
+{
+  "artifact": "k3-attnres-mindset-recreation",
+  "title": "K3 / Attention Residuals — Mindset-style Remotion recreation",
+  "status": "recreation study; not a paper-video content candidate; not registered/approved/published",
+  "based_on": "https://github.com/sxhzju/motion-remotion-04-mindset-20260924",
+  "source_paper": "Kimi K3: Open Frontier Intelligence, arXiv:2607.24653v2, §2.2 Attention Residuals",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 60,
+    "frames": 592,
+    "duration_s": 9.866667,
+    "video": "H.264",
+    "audio": "AAC 48k stereo"
+  },
+  "narration": {
+    "provider": "bailian",
+    "model": "qwen-audio-3.1-tts-flash",
+    "voice": "longcheng_v3.1",
+    "speed": 1.1,
+    "sentences": [
+      {
+        "text": "普通残差，只留一个和。",
+        "start_s": 3.1,
+        "end_s": 4.9181667
+      },
+      {
+        "text": "注意力残差：让每一层回头，给前层打分、加权，再读回来。",
+        "start_s": 5.0,
+        "end_s": 9.7272917
+      }
+    ],
+    "final_lufs": -18.1
+  },
+  "screenshot_times_s": [
+    0.6,
+    2.4,
+    3.7,
+    5.0,
+    6.3,
+    7.6,
+    8.6,
+    9.7
+  ],
+  "checks": {
+    "tsc": "pass",
+    "render": "592/592 frames; 9.866667s; 1,453,320 bytes"
+  },
+  "files": {
+    "src/Root.tsx": "770c584d0bf168999e8870617b098a9f362693b28107d2d018b4f7e1ba62442c",
+    "public/stack.svg": "ba1f4541eb955fb09e725850ca812d047f1c6eda0609fea0c99bf1619ff93dff",
+    "public/narration.m4a": "e46696416251624920b27591807c1e314c223ddf5d05c8453d9b8121bc442cd2",
+    "audio/narration-timed.wav": "fe7372fc5c5d478b930d41eb2677ae3e6eadd0cc90c30095e5093703ecaaa8c9",
+    "audio/narration.wav": "1b1b0f2c67034ff61add746fa81ee391eddb108ff55016969caa9b70145a0b93",
+    "audio/a.wav": "23f932eb74e11bbeaf1c8ffe72319afd958374c030f80d0cbd2acffd24de5b82",
+    "audio/b.wav": "2f1f855128e59a7f4981a9cf6a26d6974e4c9283bd40ae5bbbc1cb4c5560b3e2",
+    "out/k3-attnres.mp4": "f9bc7df454618457e8d858e5e4f248135a84e10cde3e9ac3dbd89bd5ad683c80",
+    "out/preview.png": "ac435f80226a57b7a61dbe99a3dd708b4a8d309cc927a0582f9ad1f3ef282a43",
+    "README.md": "fdb6169e2afc29deb1a8d883c93b5211c16bf287bb89919efd45d457c3c40368",
+    "narration.txt": "9c4d4b041e771bc8fce9384fa0beae0b04bd0abf9d53359ad26eaddd71cde05d",
+    "subtitles.srt": "5be2112a27712e9dabc69c875aaa76d74e47944b0544a769dee5e890b08d71e1",
+    "package.json": "164e351a708031c0767c9df43a0e2439da564c52a80bae6a55fc4665396f9664",
+    "package-lock.json": "63579350d0b70705c2741450b65eca98d06583b09708300fce8c4cb0548c4845",
+    "out/contact.png": "7575e422022eee46cd9873fd69cc1715d61f6fe08918aad03ef83da865db0595",
+    "REPLICATION-LOGIC.md": "8772124af66b39fb592a507cf9dfc82677306b7b3676e37bae3841dacee30ec9",
+    "docs/PROVENANCE.md": "c3e2db1843a9ea0b64783d7cff4ef2041f442eed3eb3626c2fa669c3bb5f4af1",
+    ".gitignore": "c187a764c526135ecf337962c27727cc3361f2478009dbae89bee737ac3afcb1",
+    "scripts/trim-audio-tail.mjs": "dc6620d8e93a1e199db3d068e36bef0b768f1ae482ce2ba9244eff2c30783a52",
+    "src/index.ts": "2e0e358282a1b998a65387c653b97c2bb2eb7aae94cf200fc0b8d919f7be73a6",
+    "tsconfig.json": "06471e2184dcc09de20060f051376a894cfa8c710297c01193a4afdc59c5d365"
+  }
+}

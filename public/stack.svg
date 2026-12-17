@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 350" width="420" height="350">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#4a4a4a"/>
+      <stop offset="0.55" stop-color="#303030"/>
+      <stop offset="1" stop-color="#1b1b1b"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2a2a"/>
+      <stop offset="1" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161616"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.35" cy="0.28" r="0.8">
+      <stop offset="0" stop-color="#ffd0d2"/>
+      <stop offset="0.35" stop-color="#ff7a80"/>
+      <stop offset="1" stop-color="#d7414b"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff666d" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff666d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- floor shadow -->
+  <ellipse cx="210" cy="313" rx="132" ry="20" fill="#000000" opacity="0.20" filter="url(#soft)"/>
+
+  <g filter="url(#shadow)">
+    <!-- four isometric slabs, bottom to top -->
+    <g>
+      <polygon points="210,214 332,252 210,290 88,252" fill="url(#top)"/>
+      <polygon points="88,252 210,290 210,312 88,274" fill="url(#left)"/>
+      <polygon points="210,290 332,252 332,274 210,312" fill="url(#right)"/>
+      <path d="M 96 252 L 210 287 L 326 251" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+    </g>
+    <g>
+      <polygon points="210,170 332,208 210,246 88,208" fill="url(#top)"/>
+      <polygon points="88,208 210,246 210,268 88,230" fill="url(#left)"/>
+      <polygon points="210,246 332,208 332,230 210,268" fill="url(#right)"/>
+      <path d="M 96 208 L 210 243 L 326 207" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+    </g>
+    <g>
+      <polygon points="210,126 332,164 210,202 88,164" fill="url(#top)"/>
+      <polygon points="88,164 210,202 210,224 88,186" fill="url(#left)"/>
+      <polygon points="210,202 332,164 332,186 210,224" fill="url(#right)"/>
+      <path d="M 96 164 L 210 199 L 326 163" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.5"/>
+    </g>
+    <g>
+      <polygon points="210,82 332,120 210,158 88,120" fill="url(#top)"/>
+      <polygon points="88,120 210,158 210,180 88,142" fill="url(#left)"/>
+      <polygon points="210,158 332,120 332,142 210,180" fill="url(#right)"/>
+      <path d="M 96 120 L 210 155 L 326 119" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- glow above the top slab -->
+  <ellipse cx="210" cy="106" rx="104" ry="48" fill="url(#glow)" opacity="0.9"/>
+
+  <!-- the query token: small isometric cube on the top slab -->
+  <g>
+    <polygon points="210,74 236,88 210,102 184,88" fill="url(#core)"/>
+    <polygon points="184,88 210,102 210,130 184,116" fill="#d54850"/>
+    <polygon points="210,102 236,88 236,116 210,130" fill="#9e2f39"/>
+  </g>
+
+  <!-- thin "read" rays down to earlier layers -->
+  <g fill="none" stroke="#ff666d" stroke-opacity="0.35" stroke-width="1.4" stroke-linecap="round">
+    <path d="M 196 128 C 176 154 138 168 112 190" stroke-dasharray="2 5"/>
+    <path d="M 224 128 C 246 154 286 170 308 192" stroke-dasharray="2 5"/>
+    <path d="M 210 132 C 198 164 180 196 150 220" stroke-dasharray="2 6"/>
+  </g>
+</svg>
